@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../Html DZ 2"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../Html DZ"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Html css практика"
+	}
+}
